@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Alunos</title>
+</head>
+<body>
+    <nav>
+        <a href = "index.html">Home</a>
+        <a href = "cursos.html">Cursos</a>
+        <a href = "cadastro.html">Cadastro de Alunos</a>
+        <a href = "contato.html">Contato</a>
+    </nav>
+
+    <h1>Cadastro de Alunos</h1>
+    
+    <form>
+        <label for="nome">Nome Completo:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="idade">Idade:</label><br>
+        <input type="number" id="idade" name="idade" required><br><br>
+        
+        <label for="curso">Curso:</label><br>
+        <select id="curso" name="curso" required>
+            <option value="">Selecione um curso</option>
+            <option value="administrador">Administrador de banco de dados</option>
+            <option value="programacao">Programação</option>
+            <option value="analista">Logística</option>
+            <option value="assistente">Analista de Dados</option>
+        </select><br><br>
+
+        <label  for = "Turno">Turno:</label><br>
+        <select id="turno" name="turno" required>
+            <option value="">Selecione um turno</option>
+            <option value="manha">Manhã</option>
+            <option value="tarde">Tarde</option>
+            <option value="noite">Noite</option>
+        </select><br><br>
+
+        <label>Interesses:</label><br>
+    <input type="checkbox" id="Básico" name="interesses" value="Básico">
+    <label for="Básico">Básico</label><br>
+    <input type="checkbox" id="Intermediário" name="interesses" value="Intermediário">
+    <label for="Intermediário">Intermediário</label><br>
+    <input type="checkbox" id="Avançado" name="interesses" value="Avançado">
+    <label for="Avançado">Avançado</label><br><br>
+
+        </label>
+   
+    <button type="submit">Enviar</button>
+
+    </form>
+</body>
+</html>

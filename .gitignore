@@ -1,0 +1,26 @@
+# Binaries
+bin/
+obj/
+
+# User-specific files
+*.suo
+*.user
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Packages
+packages/
+*.nupkg
+
+# Build
+build/
+dist/
